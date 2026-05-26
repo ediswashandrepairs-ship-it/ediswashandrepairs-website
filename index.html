@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Edi's Wash & Repairs LLC</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; color: #333; }
+
+    header {
+      background-color: #1a1a2e;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    header h1 { font-size: 2rem; }
+    header p { font-size: 1rem; color: #aaa; margin-top: 5px; }
+
+    nav {
+      background-color: #16213e;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 12px;
+    }
+    nav a {
+      color: #e0e0e0;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    nav a:hover { color: #f0a500; }
+
+    .hero {
+      background-color: #0f3460;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hero h2 { font-size: 2rem; margin-bottom: 10px; }
+    .hero p { font-size: 1.1rem; color: #ccc; }
+    .hero a {
+      display: inline-block;
+      margin-top: 20px;
+      background: #f0a500;
+      color: #fff;
+      padding: 12px 28px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section { padding: 50px 20px; max-width: 900px; margin: auto; }
+    section h2 {
+      text-align: center;
+      font-size: 1.6rem;
+      margin-bottom: 25px;
+      color: #1a1a2e;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+    }
+    .service-card {
+      background: #f4f4f4;
+      border-radius: 8px;
+      padding: 20px;
+      text-align: center;
+      font-weight: bold;
+      color: #0f3460;
+      font-size: 1rem;
+    }
+
+    .payment {
+      background: #f9f9f9;
+      border-radius: 8px;
+      padding: 30px;
+      text-align: center;
+    }
+    .payment p {
+      font-size: 1rem;
+      margin: 8px 0;
+      color: #333;
+    }
+    .payment span { font-weight: bold; color: #0f3460; }
+
+    .contact {
+      background: #1a1a2e;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .contact h2 { font-size: 1.5rem; margin-bottom: 15px; }
+    .contact p { margin: 6px 0; font-size: 1rem; color: #ccc; }
+    .contact a { color: #f0a500; text-decoration: none; }
+
+    footer {
+      background: #0f3460;
+      color: #aaa;
+      text-align: center;
+      padding: 15px;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Edi's Wash & Repairs LLC</h1>
+    <p>Clean Spaces. Quality Work. Honest Service.</p>
+  </header>
+
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#payment">Payment</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="hero">
+    <h2>Professional & Reliable</h2>
+    <p>Serving your home and business with quality you can trust.</p>
+    <a href="#contact">Get a Quote</a>
+  </div>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+      <div class="service-card">🚿 Pressure Washing</div>
+      <div class="service-card">🔧 Repairs</div>
+      <div class="service-card">🏗️ Construction</div>
+      <div class="service-card">🛠️ Handyman Services</div>
+    </div>
+  </section>
+
+  <section id="payment">
+    <h2>Payment Options</h2>
+    <div class="payment">
+      <p>💵 <span>Cash</span></p>
+      <p>💰 <span>PayPal:</span> Ediswashandrepairs@gmail.com</p>
+      <p>📱 <span>Zelle:</span> Ediswashandrepairs@gmail.com</p>
+    </div>
+  </section>
+
+  <div class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>📧 <a href="mailto:Ediswashandrepairs@gmail.com">Ediswashandrepairs@gmail.com</a></p>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Edi's Wash & Repairs LLC. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
